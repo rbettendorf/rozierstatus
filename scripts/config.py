@@ -40,7 +40,6 @@ MONITORED = {
     "fast_channel_the_practice": None,
     "fast_channel_to_catch_a_smuggler": None,
     "fast_channel_who_wants_to_be_a_millionaire": None,
-    "fast_channel_wicked_tuna": None,
     "fast_channel_wipeout": None,
     "fast_channel_90s_hits": "fast_channel_felicity",
 }
@@ -64,7 +63,7 @@ INACTIVE = [
 ]
 
 # Suppressed everywhere: never fetched, shown or counted.
-SUPPRESSED = ["fast_channel_on_the_red_carpet", "fast_channel_otv_true_crime"]
+SUPPRESSED = ["fast_channel_on_the_red_carpet", "fast_channel_otv_true_crime", "fast_channel_wicked_tuna"]  # wicked_tuna: sunset, removed 2026-12-30
 
 # Shown on the site but left out of the emailed summary.
 EMAIL_EXCLUDE = ["fast_channel_the_ocho", "fast_channel_car_chases"]
